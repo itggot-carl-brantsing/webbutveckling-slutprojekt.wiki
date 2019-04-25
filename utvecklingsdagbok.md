@@ -1,3 +1,12 @@
+#### 2019-04-25
+##### Vad har jag gjort idag?
+Idag har jag tagit hand om en skugg elev så det kan man säga tog upp lite tid. Man ska inte skylla ifrån sig men jag gjorde min plikt som ambasadör. Jag försökte starta med att göra menyn med honom, men det gick inte så bra. Dock i slutet efter att ha kollat på gammal cod och inspereras av den så lyckades jag skapa en meny. 
+##### Vad hade jag för problem?
+jag fick inte min JS att fungera. Jag löste detta genom att kolla igenom gammal cod och på det sättet hittade jag fel (stavfel). 
+##### Vad ska jag göra nästa gång?
+Fixa gridet. Det kan bli en utmaning. 
+##### Vad ska jag tänka på tills nästa gång?
+Grid först. 
 #### 2019-04-11
 ##### Vad har jag gjort idag?
 Idag har jag gjort klart mina skisser. 
