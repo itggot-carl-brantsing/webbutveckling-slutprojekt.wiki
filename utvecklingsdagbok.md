@@ -6,6 +6,7 @@ Jag fick några problem. Först så var det hur jag skulle kunna skriva olika gr
 ##### Vad ska jag göra nästa gång?
 göra klart iron.html. 
 ##### Vad ska jag tänka på tills nästa gång?
+Se till att hemsidorna fortsätter att vara anpassbara för olika mobila enheter
 #### 2019-04-25
 ##### Vad har jag gjort idag?
 Idag har jag tagit hand om en skugg elev så det kan man säga tog upp lite tid. Man ska inte skylla ifrån sig men jag gjorde min plikt som ambasadör. Jag försökte starta med att göra menyn med honom, men det gick inte så bra. Dock i slutet efter att ha kollat på gammal cod och inspereras av den så lyckades jag skapa en meny. 
