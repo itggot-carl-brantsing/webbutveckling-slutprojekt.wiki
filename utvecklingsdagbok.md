@@ -1,3 +1,11 @@
+#### 2019-05-02
+##### Vad har jag gjort idag?
+Idag har jag gjort klart mitt grid för index.html och fixat så att allt är redo för att snygas till. 
+##### Vad hade jag för problem?
+Jag fick några problem. Först så var det hur jag skulle kunna skriva olika grids för olika sidor. Detta löste jag genom att för varje sida skapa en egen wrapper med eget grid och specifika variabler för sidorna. Ett annat problem var att det som jag skrev inte dök upp. Problemet var att yeild inte stod i layouten. Jag hade också problemet med att centrara lite saker. Slutligen blev lösningen att jag skrev in jusfiy-self: center. Detta skervs inte i föräldrar diven utan i dotter diven. 
+##### Vad ska jag göra nästa gång?
+göra klart iron.html. 
+##### Vad ska jag tänka på tills nästa gång?
 #### 2019-04-25
 ##### Vad har jag gjort idag?
 Idag har jag tagit hand om en skugg elev så det kan man säga tog upp lite tid. Man ska inte skylla ifrån sig men jag gjorde min plikt som ambasadör. Jag försökte starta med att göra menyn med honom, men det gick inte så bra. Dock i slutet efter att ha kollat på gammal cod och inspereras av den så lyckades jag skapa en meny. 
