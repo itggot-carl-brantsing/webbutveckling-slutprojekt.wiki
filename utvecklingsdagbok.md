@@ -1,3 +1,12 @@
+#### 2019-05-09
+##### Vad har jag gjort idag?
+Idag har jag gjort klart min index, iron och captain.html. Vad jag menar med gjort klart är att jag har fixat alla grid så där text ska ligga kan text ligga och bilder dessamma, så mycket grid och många dotter. Jag fixade också min meny idag. Detta fick jag lite hjälp med. 
+##### Vad hade jag för problem?
+Jag hade problem med att få min meny att fungera så jag ville. Jag trodde att grid skulle vara det bästa men efter tester att via hover funkade det inte. Jag skrev att width skulle öka men det gjorde den inte. Jag använde mig av position absolute, det funkade inte. Lösningen var flex-colum och inte ett grid. Då det är så många ändrande delar passar inte grid. Den har inbyggt att lägga mina divar så som jag vill ha dem. 
+##### Vad ska jag göra nästa gång?
+Göra klart min spiderman.html och börja på desctop. 
+##### Vad ska jag tänka på tills nästa gång?
+Grid passar inte alltid håll koll på det. Fortsätt med lämpliga namn. 
 #### 2019-05-02
 ##### Vad har jag gjort idag?
 Idag har jag gjort klart mitt grid för index.html och fixat så att allt är redo för att snygas till. 
