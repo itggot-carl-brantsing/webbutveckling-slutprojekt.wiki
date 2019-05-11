@@ -1,3 +1,12 @@
+#### 2019-05-10
+##### Vad har jag gjort idag?
+Iag har jag i princip gjort klart spider.html. I det arbetet inkuluderas att göra många divar, olika grid system, flex och många dotter klasser. Jag gjorde lite ändringar av min skiss. Jag gjorde en div på en div så när man hovrar över kommer diven bli genomsynlig och den andra diven som också innehåller en h2 bli synlig. 
+##### Vad hade jag för problem?
+Mitt grid fungerade inte. Men det löste sig automagiskt av att jag lade in storlek på de classer som skulle ligga där i. Problemet var att det blev ett rutnätt och inte endast rows. 
+##### Vad ska jag göra nästa gång?
+Ska fixa länkarna och bilder eller börja på desctop verstionen. Bilderna är lite klurliga men eftersom inget om att hemsidan ska publiceras på en server har sagt eller att jag har något kommersielt syfte så är det tilltåtet att använda bilderna.
+##### Vad ska jag tänka på tills nästa gång?
+se till att PS blir bra och att jag lämnar utrymme så att olika enheter av mobiler fungerar
 #### 2019-05-09
 ##### Vad har jag gjort idag?
 Idag har jag gjort klart min index, iron och captain.html. Vad jag menar med gjort klart är att jag har fixat alla grid så där text ska ligga kan text ligga och bilder dessamma, så mycket grid och många dotter. Jag fixade också min meny idag. Detta fick jag lite hjälp med. 
