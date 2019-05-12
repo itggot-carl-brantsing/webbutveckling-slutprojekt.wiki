@@ -1,3 +1,10 @@
+#### 2019-05-12
+##### Vad har jag gjort idag?
+Idag har jag blivt klar med arbetet. Jag började med att fixa link bilderna, sedan var det strukturen i desctop versionen som var på g. Då gällde det så klart grid, lite flex och en hel del med classes. För att sammanfatta det ännu mer var det mycket photoshopande. Både enkla optimeringar men också avancerat photoshop av att sammanlägga två bilder. 
+##### Vad hade jag för problem?
+Inga förutom att det tog massor av tid. 
+##### Vad ska jag göra nästa gång?
+kankse kamratrespons
 #### 2019-05-10
 ##### Vad har jag gjort idag?
 Iag har jag i princip gjort klart spider.html. I det arbetet inkuluderas att göra många divar, olika grid system, flex och många dotter klasser. Jag gjorde lite ändringar av min skiss. Jag gjorde en div på en div så när man hovrar över kommer diven bli genomsynlig och den andra diven som också innehåller en h2 bli synlig. 
