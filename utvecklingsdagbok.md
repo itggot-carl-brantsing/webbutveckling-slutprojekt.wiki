@@ -43,7 +43,7 @@ Fixa gridet. Det kan bli en utmaning.
 Grid först. 
 #### 2019-04-11
 ##### Vad har jag gjort idag?
-Idag har jag gjort klart mina skisser. 
+Idag har jag gjort klart mina skisser. För vissa av mina sidor har jag också målat upp hur gridet ser ut. Detta tog dock väldigt mycket tid så jag hann inte göra det på alla. Man kan säga att på dem jag gjort det är exempel på hur de kommer se ut. Viktigt att påpeka är att oftast där jag dragit linjer som betyder när en div slutar är också där gridet slutar för den rown i gridet. 
 ##### Vad hade jag för problem?
 Jag vill göra så att varje boxstav i marvel skulle vara enskillt och ha sin egen skugga. Detta gick inte då box-shadow skulle lägga sig runt boxen.  
 ##### Vad ska jag göra nästa gång?
