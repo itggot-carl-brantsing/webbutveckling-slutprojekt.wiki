@@ -1,5 +1,9 @@
 #### 2019-05-12
 ##### Vad har jag gjort idag?
+Optimering av bilder. Flyttade mina photoshopade bilder (jpg) till img mappen och mina orginal till psd mappen. Detta var tydligen så de skulle vara. Tog bort onödig kort i domträden. 
+##### Vad hade jag för problem?
+#### 2019-05-12
+##### Vad har jag gjort idag?
 Idag har jag blivt klar med arbetet. Jag började med att fixa link bilderna, sedan var det strukturen i desctop versionen som var på g. Då gällde det så klart grid, lite flex och en hel del med classes. För att sammanfatta det ännu mer var det mycket photoshopande. Både enkla optimeringar men också avancerat photoshop av att sammanlägga två bilder. Jag lade också till lite webfonts.
 ##### Vad hade jag för problem?
 Inga förutom att det tog massor av tid. 
