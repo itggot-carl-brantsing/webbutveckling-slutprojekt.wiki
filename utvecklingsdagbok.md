@@ -1,13 +1,13 @@
 #### 2019-05-12
 ##### Vad har jag gjort idag?
-Idag har jag blivt klar med arbetet. Jag började med att fixa link bilderna, sedan var det strukturen i desctop versionen som var på g. Då gällde det så klart grid, lite flex och en hel del med classes. För att sammanfatta det ännu mer var det mycket photoshopande. Både enkla optimeringar men också avancerat photoshop av att sammanlägga två bilder. 
+Idag har jag blivt klar med arbetet. Jag började med att fixa link bilderna, sedan var det strukturen i desctop versionen som var på g. Då gällde det så klart grid, lite flex och en hel del med classes. För att sammanfatta det ännu mer var det mycket photoshopande. Både enkla optimeringar men också avancerat photoshop av att sammanlägga två bilder. Jag lade också till lite webfonts.
 ##### Vad hade jag för problem?
 Inga förutom att det tog massor av tid. 
 ##### Vad ska jag göra nästa gång?
 kankse kamratrespons
 #### 2019-05-10
 ##### Vad har jag gjort idag?
-Iag har jag i princip gjort klart spider.html. I det arbetet inkuluderas att göra många divar, olika grid system, flex och många dotter klasser. Jag gjorde lite ändringar av min skiss. Jag gjorde en div på en div så när man hovrar över kommer diven bli genomsynlig och den andra diven som också innehåller en h2 bli synlig. 
+Iag har jag i princip gjort klart spider.html. I det arbetet inkuluderas att göra många divar, olika grid system, flex och många dotter klasser. Jag gjorde lite ändringar utifrån min skiss. Jag gjorde en div på en div och ladde på en transition så när man har musen över kommer hover köras och divens background- color bli transparent och den andra diven som också innehåller en h2 bli synlig, samt att musspilen blir en muspekare. 
 ##### Vad hade jag för problem?
 Mitt grid fungerade inte. Men det löste sig automagiskt av att jag lade in storlek på de classer som skulle ligga där i. Problemet var att det blev ett rutnätt och inte endast rows. 
 ##### Vad ska jag göra nästa gång?
@@ -16,7 +16,7 @@ Ska fixa länkarna och bilder eller börja på desctop verstionen. Bilderna är 
 se till att PS blir bra och att jag lämnar utrymme så att olika enheter av mobiler fungerar
 #### 2019-05-09
 ##### Vad har jag gjort idag?
-Idag har jag gjort klart min index, iron och captain.html. Vad jag menar med gjort klart är att jag har fixat alla grid så där text ska ligga kan text ligga och bilder dessamma, så mycket grid och många dotter. Jag fixade också min meny idag. Detta fick jag lite hjälp med. 
+Idag har jag gjort klart min index, iron och captain.html. Vad jag menar med gjort klart är att jag har fixat alla grid så där text ska ligga kan text ligga och bilder dessamma, så mycket grid och många dotter. Jag fixade också min meny idag. Jag lade då till webicons. Här jobbade jag också med pseudoklasser genom att föra så att mina links inte blev lilla, samt att jag fick ha olika färger på dem för olika media queries. Detta var inte palanerat enligt mina skisser men fick görs för att anpassa sidan till de bilder jag valt. 
 ##### Vad hade jag för problem?
 Jag hade problem med att få min meny att fungera så jag ville. Jag trodde att grid skulle vara det bästa men efter tester att via hover funkade det inte. Jag skrev att width skulle öka men det gjorde den inte. Jag använde mig av position absolute, det funkade inte. Lösningen var flex-colum och inte ett grid. Då det är så många ändrande delar passar inte grid. Den har inbyggt att lägga mina divar så som jag vill ha dem. 
 ##### Vad ska jag göra nästa gång?
