@@ -1,6 +1,6 @@
 #### 2019-05-29
 ##### Vad har jag gjort idag?
-Jag har ändrat divar till det korrekta t.ex. article. Kortade ned kod och tog bort klass namn och använde nth istellet. 
+Jag har ändrat divar till det korrekt semantiskt html t.ex. article. Kortade ned kod och tog bort klass namn och använde nth istellet. 
 #### 2019-05-12
 ##### Vad har jag gjort idag?
 Optimering av bilder. Flyttade mina photoshopade bilder (jpg) till img mappen och mina orginal till psd mappen. Detta var tydligen så de skulle vara. Tog bort onödig kort i domträden. 
